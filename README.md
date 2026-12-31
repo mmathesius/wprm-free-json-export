@@ -1,7 +1,8 @@
 # wprm-free-json-export
-WPRM Free JSON Exporter Plug-In
+WPRM Free JSON Exporter & Importer
 
-Adds a 1-click button under Tools > WPRM JSON Export to export
-all WP Recipe Maker recipes in WPRM's native JSON format.
+Adds a 1-click JSON export and JSON importer under
+Tools > WPRM JSON Export/Import using WP Recipe Maker's native schema.
+
 
 Authored by Google Gemini AI with prompting by Merlin Mathesius.
